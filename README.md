@@ -148,3 +148,4 @@ Invalid request bodies automatically return `422 Unprocessable Entity`.
 - Sorting accepts only the two permitted columns and two permitted directions.
 - Database connections are closed after each operation.
 - The database table is initialized at application startup.
+"# Movie-Collection-API" 
